@@ -1,0 +1,323 @@
+*{
+   font-family: serif;
+
+}
+html, body {
+    height:auto;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.title{
+    height: 50px;
+    width: 95vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.heading{
+    height: 40px;
+    width: 300px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+.wikipic{
+    height: 40px;
+    width: 40px;
+}
+.line{
+    width: 20px;
+    
+}
+.searchbar{
+    height: 50px;
+    width: 300px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+}
+.text h2 {
+    margin: 0;
+    font-size: 25px;
+}
+.text p {
+    margin: 0;
+    font-size: 12px;
+    color: #958b8b;
+}
+.searchbar a{
+    text-decoration: none;
+}
+.searchbar a:hover{
+    text-decoration: underline;
+}
+.links{
+    height: 25px;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 15px;
+}
+.links a{
+    text-decoration: none;
+}
+.head{
+    margin-top: 30px;
+}
+.container{
+    /* border: 2px solid black; */
+    height: auto;
+    width: 100vw;
+    display: flex;
+    min-height: 100vh;
+    align-items: flex-start;
+}
+.contents{
+    font-size: 15px;
+    width: 180px;
+    margin-right: 20px;
+    position: sticky;
+    top: 60px;
+    align-self: flex-start;
+    height: fit-content;  
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+    border: 1px solid gray;
+    position: sticky;
+    top: 40px; 
+}
+.matter{
+    width:50%;
+    margin-right: 30px;
+}
+.pictures{
+     width: 18%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid gray;
+}
+.contents a{
+    padding-bottom: 7px;
+    text-decoration: none;
+}
+.contents a:hover{
+    text-decoration: underline;
+}
+.leftlinks {
+    margin-left: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+.leftlinks a{
+  margin-left: 10px;
+}
+.sidelinks a{
+    margin-left: 10px;
+     margin-right: 40px;
+}
+.pictop {
+    height: 500px;
+    background-color: rgb(235, 235, 210);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 230px;
+    height: 50px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.peapic{
+    height: 150px;
+    width: 220px;
+    padding: 5px;
+}
+.scientific th{
+width: 200px;
+}
+.scientific table {
+    width: 240px;
+}
+.scientific table a{
+    text-decoration: none;
+}
+.groups a{
+text-decoration: none;
+}
+.groups{
+    width: 240px;
+}
+.groups th{
+    width: 220px;
+}
+.words{
+      width: 240px;
+}
+.table th{
+     width: 220px;
+}
+.word a{
+    text-decoration: none;
+}
+.pictwo{
+    height: 260px;
+    width: 220px;
+    border: 1px solid gray;
+}
+.pictwo img{
+   height: 178px; 
+   width: 200px;
+padding: 10px;
+}
+  
+  .pictwo p{
+    padding: 5px;
+  }
+.picthree{
+    width: 250px;
+    height: 350px;
+    margin-top: 15px; 
+    border: 1px solid gray;
+}
+.picthree p{
+    padding: 5px;
+}
+.picthree img{
+   height: 250px;
+    width: 220px;
+    padding-left: 15px;  
+    margin-top: 15px; 
+    border: none;
+}
+.picfour{
+    width: 250px;
+    height: 350px;
+    margin-top: 15px; 
+    border: 1px solid gray;
+}
+.picfour img{
+   height: 250px;
+    width: 220px;
+    padding-left: 15px;  
+    margin-top: 15px; 
+    border: none;
+}
+.picfour p{
+ padding: 5px;
+}
+.picfive{
+    width:250px;
+    height: 260px;
+      margin-top: 15px; 
+       border: 1px solid gray;
+}
+.picfive img{
+    width: 220px;
+    height: 200px;
+    border: none;
+    padding: 10px;
+}
+.picsix{
+      width:250px;
+    height: 260px;
+      margin-top: 15px; 
+       border: 1px solid gray;
+}
+.picsix img{
+     width: 220px;
+    height: 200px;
+    border: none;
+    padding: 10px;
+}
+.picseven{
+      width:250px;
+      height: 275px;
+      margin-top: 15px; 
+       border: 1px solid gray;
+}
+.picseven img{
+     width: 220px;
+    height: 200px;
+    border: none;
+    padding: 10px;
+}
+.middilepic{
+    height: 280px;
+    width: 280px;
+    float: left;
+    border: 1px solid gray;
+    margin: 8px;
+}
+.middilepic img{
+  height: 220px;
+  width: 250px;
+  padding-left: 15px;
+  margin-top: 5px;
+}
+.flypeacock{
+     height: 285px;
+    width: 250px;
+    border: 1px solid gray;
+      margin-top: 15px; 
+}
+.flypeacock img{
+    height: 220px;
+   width: 200px;
+   border: none;
+      margin-top: 10px; 
+        padding-left: 15px;
+}
+.appearence{
+    width: 12%;
+    position: sticky;
+    top: 60px; 
+    align-self: flex-start;
+    height: fit-content;
+}
+.lastbar {
+    right: 20px;
+    width: 150px;
+   padding-right: 20px;
+   border: 1px solid gray;
+   padding-left: 10px;
+   position: sticky;
+   top: 40px;
+}
+.lastbar label {
+    margin: 4px 0;
+}
+.lastbar h5 {
+    margin: 6px 0;
+}
+.sitpic img{
+    float: left;
+    height:100px;
+    width:180px;
+}
+.diet img{
+    float:right;
+    height:150px;
+    width:180px;
+}
+.feather{
+    height: 355px;
+    width: 250px;
+    border: 1px solid gray;
+     margin-top: 15px; 
+}
+.feather img{
+     height: 300px;
+    width: 200px;
+     border: none;
+      margin-top: 10px; 
+        padding-left: 15px;
+}
+.para img{
+    height: 300px;
+    width: 200px;
+    float: right;
+}
